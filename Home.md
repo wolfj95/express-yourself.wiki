@@ -1,0 +1,9 @@
+Welcome to the express-yourself wiki!
+
+This simple app explores the ways users can interact with devices physically by utilizing the sensors in most smartphones. This allows users to select colors by flicking and rotating the device rather than scrolling through color tiles. When the device is flicked backward, a new color is randomly selected. The user can then alter the shade of this color by spinning the device. To stop searching for a color, the user can tap the screen to maintain the current color.
+
+This is not intended to create a more efficient method for users selecting a color which they already have in mind. Instead, this facilitates discovery of colors as users explore semi-random color selections. Additionally, the physical interface changes the affordances of color selection by requiring physical input (beyond scrolling and tapping) to manipulate the color.
+
+This interface represents an early concept for a portion of the user interface for my Beyond Bits and Atoms final project. In this project, we will be utilizing e-textiles to inspire children to think about the ways they represent their identities and give them creative agency over the representation of their own identity. Especially at a young age, the color of clothing is an important part of the representation of identity, particularly in the ways children represent their genders. By utilizing a color selector which uses both random and user-generated input, the app empowers users to play with the colors that represent them by giving them some control but ultimately relying on randomness to choose colors.
+
+There is still work to be done to improve the experience of using the app. There is a physical tilt point where random colors are repeatedly selected which could benefit from a delay in color choices or in a reliance on a change in position rather than position. Additionally, the shade selecting could be improved by relying on a smaller, better-defined range of motion.
